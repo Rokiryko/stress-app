@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2D stress and strain rosette analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>2D stress analysis</h1>
+  <p>Tension is positive. θ is counterclockwise from x. Positive τxy acts in +y on the +x face.</p>
+
+  <label>σx (MPa) <input id="sx" type="number" step="any" value="100"></label>
+  <label>σy (MPa) <input id="sy" type="number" step="any" value="20"></label>
+  <label>τxy (MPa) <input id="txy" type="number" step="any" value="30"></label>
+  <label>Plane angle θ (degrees) <input id="theta" type="number" step="any" value="30"></label>
+  <label>Rotate the plane <input id="slider" type="range" min="-90" max="90" step="1" value="30"></label>
+
+  <table><tbody id="results"></tbody></table>
+
+  <h2>Mohr's circle</h2>
+  <svg id="mohr" viewBox="0 0 500 400" width="100%" style="background:#fff"></svg>
+
+  <h2>Rotated stress element</h2>
+  <svg id="element" viewBox="0 0 400 420" width="100%" style="background:#fff"></svg>
+
+  <h2>Strain rosette analysis</h2>
+  <label>Rosette type
+    <select id="type">
+      <option value="rectangular">Rectangular (0°, 45°, 90°)</option>
+      <option value="delta">Delta (0°, 60°, 120°)</option>
+    </select>
+  </label>
+  <label>εa, gauge at 0° (µε) <input id="ea" type="number" step="any" value="400"></label>
+  <label>εb, second gauge (µε) <input id="eb" type="number" step="any" value="300"></label>
+  <label>εc, third gauge (µε) <input id="ec" type="number" step="any" value="-100"></label>
+  <label>Young's modulus E (GPa) <input id="E" type="number" step="any" value="200"></label>
+  <label>Poisson's ratio ν <input id="nu" type="number" step="any" value="0.3"></label>
+  <table><tbody id="rosetteResults"></tbody></table>
+  <p>Assumes isotropic, linear elastic material in plane stress. γxy is engineering shear strain.</p>
+
+  <!-- order matters: maths, then drawing, then the page logic -->
+  <script src="stress.js"></script>
+  <script src="plots.js"></script>
+  <script src="rosette.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

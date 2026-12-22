@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 1rem;
+       background: #f3f6f8; color: #17242d; line-height: 1.5; }
+h1 { border-bottom: 4px solid #0b6e75; }
+label { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: .5rem 0; }
+input { width: 9rem; padding: .4rem; font: inherit; }
+table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: #fff; }
+td { padding: .5rem; border-bottom: 1px solid #cbd6dc; }
+td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
