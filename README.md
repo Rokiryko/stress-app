@@ -2,6 +2,8 @@
 
 A web application for plane stress transformation and strain rosette analysis, with an interactive Mohr's circle and rotated stress element. Built with HTML, CSS and JavaScript (no libraries).
 
+**Live app:** https://rokiryko.github.io/stress-app/
+
 ## Files
 | File | Purpose |
 |---|---|
